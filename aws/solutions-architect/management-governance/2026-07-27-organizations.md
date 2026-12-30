@@ -6,6 +6,8 @@
 
 * AWS `Organizations` is an aws service for centrally managing multiple aws accounts as a single entity
     - an `organizatoin` is the container that holds those account
+    - it auto creates an `OrganizationAccountAccessRole` that allows admin in management account to access and manage member accounts
+        * Must be created manually if you invite an existing member account
 
 ### Components
 

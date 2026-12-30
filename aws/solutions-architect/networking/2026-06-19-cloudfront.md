@@ -6,6 +6,7 @@
 - [AWS Services Integration](#aws-services-integration)
 - [Lambda@Edge](#lambdaedge)
 - [CloudFront Functions](#cloudfront-functions)
+- [Custom Error Pages](#custom-error-pages)
 
 ## Overview
 
@@ -92,3 +93,10 @@
     - Great for header manipuation, url rewrites, validating jwt for request auth, url redirects
 
 ![alt text](images/cloudfront/image-4.png)
+
+### Custom Error Pages
+
+* `Cloudfront` allows u to add custom error pages
+    - where you can add an html to an `s3` and configure it as a static hosting website
+    - which can then be added as a second origin to your distribution
+    - at which point the page you uploaded can be used as a custom page

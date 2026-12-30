@@ -14,11 +14,14 @@
     - aws `control tower` automates the setup and configuration of `identity center` when you deploy a landing zone
         * it configures it to use its own directory and user permissions
 
+    * NOTE: does not support direct integration with linux machines
+
 ### Components
 
 * `Identity Source`: the directory of users and groups
     - you can use the built in identity center directory, connect to AD via AWS Directory Service, or link and external idp like okta
-* `Permissoin Sets`: collection of iam policies that define what tasks users or groups can perform
+* `Permission Sets`: collection of iam policies that define what tasks users or groups can perform
+    - you can use these to define fine grained permissions or attribute based permissions based on attributes the user as assigned 
 * `AWS Access Portal`: a customized web page where people login in to see and launch all assigned aws accounts, cloud applicatoins, and external saas apps
 
 ### Demo

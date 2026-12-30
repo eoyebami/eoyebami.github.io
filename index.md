@@ -545,6 +545,8 @@
     * [2026-07-29-waf](aws/solutions-architect/security/2026-07-29-waf.md)
     * [2026-07-29-shield](aws/solutions-architect/security/2026-07-29-shield.md)
     * [2026-07-29-network-firewall](aws/solutions-architect/security/2026-07-29-network-firewall.md)
+    * [2026-09-18-iam](aws/solutions-architect/security/2026-09-18-iam.md)
+    * [2026-09-28-cloudtrail](aws/solutions-architect/security/2026-09-28-cloudtrail.md)
 
 ## Google Cloud Platform
 

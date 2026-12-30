@@ -15,5 +15,8 @@
 * `Run Command`: run configuration changes and scripts remotely across large groups of servers at once
 * `Parameter Store`: save configuratoin data, db strings, and passwords safely as secure values
     - its like a secrets manager for `ec2`
+        * there is not secret rotation
+        * kms is optional for encryption
+        * can pull secrets manager secret using ssm parameter store api
 * `Patch Manager`: auto scans and installs security updates for both windows and linux os
 * `Application Manager`: allows you investigate and remediate issues in the context of applications
