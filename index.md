@@ -10,6 +10,7 @@
   - [GoLang](#golang)
     - [GoLang: Basics](#golang-basics)
 - [Linux](#linux)
+  - [Linux: Global RC](linux/global_rc.md)
   - [Linux: General Knowledge](#linux-general-knowledge)
   - [Linux: Command Operations](#linux-command-operations)
   - [Linux: Networking](#linux-networking)
