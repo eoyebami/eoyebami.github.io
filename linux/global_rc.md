@@ -13,4 +13,23 @@ alias gsw="git switch"
 alias gfr="git fetch && git rebase"
 alias gbd="git branch -D"
 alias gtd="git tag -d"
+alias k='kubectl'
+alias kctx='kubectx'
+alias kns='kubens'
+alias gfr='git fetch && git rebase'
+alias gan='gc --amend --no-edit'
+alias ols='open "$(ls -tr $HOME/Desktop/*.png | tail -1)"'
+alias ip='curl checkip.amazonaws.com | pbcopy'
+
+function kmeta(){
+  k get pods $1 -o jsonpath="{.metadata.$2}" | jq
+}
+
+function kpspec(){
+  k get pods $1 -o jsonpath="{.spec.containers[*].$2}"
+}
+
+function kspec(){
+  k get pods $1 -o jsonpath="{.spec.containers[*].$2}" | jq
+}
 ```
